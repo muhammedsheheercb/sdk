@@ -54,14 +54,14 @@ const NotFound = () => {
             </Button>
           </Link>
 
-          <Link href="/menu">
+          <Link href="/contact">
             <Button
               variant="outline"
               size="lg"
               className="cursor-pointer border-white/40 bg-white/10 px-6 py-6 font-nunitoSans text-xs font-medium uppercase tracking-widest text-white transition-all duration-300 hover:bg-white hover:text-[#095241] hover:shadow-xl"
             >
               <Search className="mr-2 h-4 w-4" />
-              Browse Menu
+              Contact us
             </Button>
           </Link>
         </div>
